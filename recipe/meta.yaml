@@ -3,7 +3,7 @@
 
 package:
   name: r-stacks
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2bbe52c742b0546005e602d35b64834213732e40725a1622b4b53c4c06e555d0
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
